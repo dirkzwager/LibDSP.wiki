@@ -31,7 +31,7 @@ LibDSP is a C++ library for experimenting with Digital Signal Processing algorit
 * Frei Chen
 
 **Furthermore:**
-Some statistical measures of images and routines to scale and resize images.
+Some statistical measures of images and routines to scale, normalize and resize images as well as manipulate color.
 
 **Dependencies**
 * GNUPlot
