@@ -1,6 +1,6 @@
 Welcome to the LibDSP wiki!
 
-LibDSP is a small C++ library for Digital signal processing inspired by CIMG (http://cimg.eu/). The library features the following algorithms:
+LibDSP is a C++ library for experimenting with Digital Signal Processing algorithms. The library features the following algorithms:
 
 **Transformations:**
 * RDFT: Real Discrete Fourier Transform
