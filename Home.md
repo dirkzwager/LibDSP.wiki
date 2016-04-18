@@ -1,6 +1,6 @@
 Welcome to the DSP wiki!
 
-In short DSP is a small C++ library for Digital signal processing. This is similar to for example CIMG (http://cimg.eu/) but contains algorithms for both 1 as 2D signals. The sources feature the following algorithms:
+In short DSP is a small C++ library for Digital signal processing inspired by CIMG (http://cimg.eu/). The library features the following algorithms:
 
 **Transformations:**
 * RDFT: Real Discrete Fourier Transform
