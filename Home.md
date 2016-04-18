@@ -15,10 +15,10 @@ LibDSP is a small C++ library for Digital signal processing inspired by CIMG (ht
 * Blackman Window
 * Hanning Window
 * Hamming Window
-* Lowpass FIR Sync
-* Highpass FIR Sync
-* Band-stop FIR
-* Band-pass FIR
+* FIR Lowpass Sync
+* FIR Highpass Sync
+* FIR Band-stop
+* FIR Band-pass
 
 **Masks:**
 * Sobel
