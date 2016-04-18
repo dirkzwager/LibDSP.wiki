@@ -34,3 +34,5 @@ In short LibDSP is a small C++ library for Digital signal processing inspired by
 **Dependencies**
 * GNUPlot
 
+**Note**
+The code still needs to be cleaned up a bit and several files need merging..
