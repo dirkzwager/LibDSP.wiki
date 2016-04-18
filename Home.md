@@ -29,7 +29,7 @@ LibDSP is a small C++ library for Digital signal processing inspired by CIMG (ht
 * Horizontal Kirsch
 * Vertical Kirsch
 * Diagonal Kirsch
-* FreiChen
+* Frei Chen
 
 **Furthermore:**
 Some statistical measures of images and routines to scale and resize images.
