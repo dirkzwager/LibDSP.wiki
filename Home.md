@@ -20,7 +20,7 @@ LibDSP is a small C++ library for Digital signal processing inspired by CIMG (ht
 * Band-stop FIR
 * Band-pass FIR
 
-**Masks**
+**Masks:**
 * Sobel
 * Horizontal Sobel
 * Vertical Sobel
@@ -30,6 +30,9 @@ LibDSP is a small C++ library for Digital signal processing inspired by CIMG (ht
 * Vertical Kirsch
 * Diagonal Kirsch
 * FreiChen
+
+**Furthermore:**
+Some statistical measures of images and routines to scale and resize images.
 
 **Dependencies**
 * GNUPlot
