@@ -6,10 +6,10 @@ In short LibDSP is a small C++ library for Digital signal processing inspired by
 * RDFT: Real Discrete Fourier Transform
 * IRDFT: Inverse Real Discrete Fourier Transform
 * CDFT: Complex Discrete Fourier Transform
-* ICDFT: Inverse Complex Discrete Fourier Transform
-* FFT: Fast Fourier Transform
-* CD2DFT: Complex Discrete 2D Fourier Transform
-* ICD2DFT: Inverse Complex Discrete 2D Fourier Transform
+* RDFFT: Real Discrete Fast Fourier Transform
+* RDRT: Real Discrete Radon Transform
+* RDHT: Real Discrete Hough Transform
+* IRDHT: Inverse Real Discrete Hough Transform
 
 **Windows:**
 * Blackman Window
